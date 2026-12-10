@@ -107,7 +107,7 @@ jobs:
       ####################################################
 
       - name: Deploy Frontend
-        working-directory: ./k8s
+        working-directory: ./k8
         run: |
           helm upgrade --install frontend ./frontend \
             --namespace testing \
