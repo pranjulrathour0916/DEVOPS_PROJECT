@@ -130,7 +130,7 @@ jobs:
       ####################################################
 
       - name: Verify Frontend
-        run: kubectl rollout status deployment/frontend -n testing
+        run: kubect rollout status deployment/frontend -n testing
 
       - name: Verify Backend
         run: kubectl rollout status deployment/backend -n testing
