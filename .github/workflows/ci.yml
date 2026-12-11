@@ -96,7 +96,7 @@ jobs:
 
       - name: Load Frontend Image
         run: |
-          kind load docker-image ${{ secrets.DOCKER_USERNAME }}/frontend:test
+          kind load doker-image ${{ secrets.DOCKER_USERNAME }}/frontend:test
 
       - name: Load Backend Image
         run: |
